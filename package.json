@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/coffee-joy/",
+    "build": "vite build --base=/html-css_124-milenness/",
     "preview": "vite preview"
   },
   "devDependencies": {
